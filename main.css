@@ -356,3 +356,41 @@ header {
   color: #3FD07D;
   font-size: 1.3rem;
 }
+
+/* Projects section */
+
+.projects {
+  text-align: center;
+  padding-top: 100px;
+  background: #DDF7F9;
+}
+
+.projects h1 {
+  font-size: 2.5rem;
+  color: var(--secondary);
+}
+
+.projects h1 span {
+  color: #FFB347;
+}
+
+.projects-container {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.row-1 {
+  display: flex;
+  gap: 26px;
+  justify-content: space-between;
+}
+
+.row-1 a img {
+  width: 100%;
+}
+
+.row-2 img {
+  width: 60%;
+  margin: 0 auto;
+}
