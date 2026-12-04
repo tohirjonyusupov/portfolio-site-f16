@@ -360,14 +360,16 @@ header {
 /* Projects section */
 
 .projects {
-  text-align: center;
   padding-top: 100px;
+  padding-bottom: 100px;
   background: #DDF7F9;
 }
 
 .projects h1 {
+  text-align: center;
   font-size: 2.5rem;
   color: var(--secondary);
+  margin-bottom: 20px;
 }
 
 .projects h1 span {
@@ -386,11 +388,71 @@ header {
   justify-content: space-between;
 }
 
+.row-1 a, .row-2 a {
+  background-color: #FFB347;
+  text-decoration: none;
+}
+
 .row-1 a img {
   width: 100%;
 }
 
+.row-1 a span {
+  color: #000;
+  font-weight: bold;
+  font-size: 1.5rem;
+  padding: 15px;
+}
+
+.row-2 {
+  display: flex;
+  justify-content: center;
+}
+.row-2 span {
+  display: block;
+}
+
 .row-2 img {
-  width: 60%;
+  width: 600px;
+}
+
+/* Contact section */
+
+.contact {
+  background-color: #F4F9FB;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.contact h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  color: var(--secondary);
+  margin-bottom: 20px;
+}
+
+.contact h1 span {
+  color: var(--primary);
+}
+
+.contact-container {
+  width: 900px;
   margin: 0 auto;
+  display: flex;
+  justify-content: space-around;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 19px 0;
+  box-shadow: -4px -3px 22px -3px rgba(0, 0, 0, 0.48);
+}
+
+.contact-form {
+  display: flex;
+  gap: 16px;
+  flex-direction: column;
+}
+
+.contact-form input {
+  width: 400px;
+  background-color: red;
 }
