@@ -1,54 +1,84 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- <link rel="stylesheet" href="main.css"> -->
-  <title>Projects</title>
+  <meta name="description" content="Tohirjonning portfolio loyihalari">
+  <link rel="stylesheet" href="main.css">
+  <title>Loyihalar | Tohirjon</title>
 </head>
-<body>
-  <header>
-      <div class="container">
-        <div class="header-container">
-      <a href="index.html" class="logo">
-        Tohirjon
-      </a>
-      <nav class="navbar">
-        <a href="index.html" class="item active">Asosiy</a>
-        <a href="family.html" class="item">Mening oialam</a>
-        <a href="friends.html" class="item">Mening do'stlarim</a>
-        <a href="projects.html" class="item">Loyihalar</a>
-      </nav>
-    </div>
-      </div>
-  </header>
-  <section id="projects" class="projects">
-      <h1> Projects <span>& Achievements</span></h1>
 
-      <div class="container">
-        <div class="projects-container">
-        <div class="row-1">
-          <a href="index.html">
-            <img src="./images/project1.png" alt="project1">
-            <span>Portfolio</span>
-          </a>
-          <a href="index.html">
-            <img src="./images/project1.png" alt="project1">
-            <span>Portfolio</span>
-          </a>
-        </div>
-        <div class="row-2">
-          <a href="index.html">
-            <img src="./images/project1.png" alt="project1">
-            <span>Portfolio</span>
-          </a>
-          <a href="index.html">
-            <img src="./images/project1.png" alt="project1">
-            <span>Portfolio</span>
-          </a>
-        </div>
+<body class="projects-page">
+  <header>
+    <div class="container">
+      <div class="header-container">
+        <a href="index.html" class="logo">Tohirjon</a>
+        <nav class="navbar" aria-label="Asosiy menyu">
+          <a href="index.html" class="item">Asosiy</a>
+          <a href="family.html" class="item">Mening oilam</a>
+          <a href="friends.html" class="item">Do'stlarim</a>
+          <a href="projects.html" class="item active" aria-current="page">Loyihalar</a>
+        </nav>
       </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="projects-heading">
+          <p class="eyebrow">Portfolio ishlarim</p>
+          <h1>Mening <span>loyihalarim</span></h1>
+          <p class="section-description">Dizayn va dasturlash yo'lida yaratgan eng yaxshi ishlarim bilan tanishing.</p>
+        </div>
+
+        <div class="projects-container">
+          <article class="project-card featured">
+            <a class="project-image" href="index.html" aria-label="Portfolio saytini ko'rish">
+              <img src="images/project1.png" alt="Shaxsiy portfolio loyihasi">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <p class="project-category">Veb-sayt</p>
+              <h2>Shaxsiy portfolio</h2>
+              <p>Men haqimda, oilam, do'stlarim va loyihalarim haqida ma'lumot beruvchi zamonaviy sayt.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+              <a class="project-link" href="index.html">Loyihani ko'rish <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a class="project-image" href="#" aria-label="Landing sahifa loyihasi">
+              <img src="images/project1.png" alt="Landing sahifa loyihasi">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <p class="project-category">Landing sahifa</p>
+              <h2>Bijir dizayn</h2>
+              <p>Mahsulotlarni taqdim etish uchun sodda va diqqatni jalb qiluvchi sahifa.</p>
+              <div class="project-tags"><span>HTML</span><span>CSS</span></div>
+              <a class="project-link" href="#">Yaqinda <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a class="project-image" href="#" aria-label="Ta'lim loyihasi">
+              <img src="images/project1.png" alt="Ta'lim platformasi loyihasi">
+              <span class="project-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-content">
+              <p class="project-category">Web loyiha</p>
+              <h2>Ta'lim platformasi</h2>
+              <p>O'quvchilar uchun qulay, toza va responsiv interaktiv web interfeys.</p>
+              <div class="project-tags"><span>Responsive</span><span>UI/UX</span></div>
+              <a class="project-link" href="#">Yaqinda <span>→</span></a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
+  </main>
 </body>
+
 </html>
